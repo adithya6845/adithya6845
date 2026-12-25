@@ -206,7 +206,7 @@ for (x, y, r) in ((150, 200, 3), (430, 230, 4), (450, 360, 2.5), (140, 400, 2), 
 a('<g class="float">')
 a(f'<circle cx="{GC[0]}" cy="78" r="40" fill="{CYAN}" opacity="0.12" filter="url(#soft)"/>')
 a(f'<circle cx="{GC[0]}" cy="78" r="34" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.5"/>')
-a(f'<image href="avatar.png" xlink:href="avatar.png" x="{GC[0]-30}" y="48" width="60" height="60" clip-path="url(#avaClip)" preserveAspectRatio="xMidYMid slice"/>')
+a(f'<circle cx="{GC[0]}" cy="68" r="11" fill="#FFFFFF" opacity="0.92"/><path d="M{GC[0]-19} 98 a19 17 0 0 1 38 0 z" fill="#FFFFFF" opacity="0.92"/>')
 a(f'<circle cx="{GC[0]}" cy="78" r="34" stroke="{CYAN}" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="4 6"/>')
 a('</g>')
 

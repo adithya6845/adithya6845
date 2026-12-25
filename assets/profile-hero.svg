@@ -347,7 +347,7 @@
 <g class="float">
 <circle cx="292" cy="78" r="40" fill="#22D3EE" opacity="0.12" filter="url(#soft)"/>
 <circle cx="292" cy="78" r="34" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.5"/>
-<image href="avatar.png" xlink:href="avatar.png" x="262" y="48" width="60" height="60" clip-path="url(#avaClip)" preserveAspectRatio="xMidYMid slice"/>
+<circle cx="292" cy="68" r="11" fill="#FFFFFF" opacity="0.92"/><path d="M273 98 a19 17 0 0 1 38 0 z" fill="#FFFFFF" opacity="0.92"/>
 <circle cx="292" cy="78" r="34" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="4 6"/>
 </g>
 <rect x="560" y="58" width="612" height="404" rx="20" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="1.4"/>
