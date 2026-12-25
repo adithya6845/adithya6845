@@ -19,45 +19,37 @@
 
 ## Tech Stack
 
-<p align="center"><em>Tools I use to build across applied AI, computer vision, web, and Android.</em></p>
-
-### Languages
-
-<p align="center">
+<p align="left">
+  <strong>LANGUAGES</strong><br />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />&nbsp;
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />&nbsp;
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=111111" alt="JavaScript" />&nbsp;
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin" />&nbsp;
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust" />
 </p>
-
-### Web &amp; Backend
-
-<p align="center">
+<p align="left">
+  <strong>WEB &amp; BACKEND</strong><br />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />&nbsp;
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />&nbsp;
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
 </p>
-
-### AI &amp; Data
-
-<p align="center">
+<p align="left">
+  <strong>AI &amp; DATA</strong><br />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />&nbsp;
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />&nbsp;
   <img src="https://img.shields.io/badge/LLM_Integrations-26334A?style=for-the-badge&amp;logo=openai&amp;logoColor=84D6E6" alt="LLM integrations" />&nbsp;
   <img src="https://img.shields.io/badge/Graph_Analytics-26334A?style=for-the-badge&amp;logo=neo4j&amp;logoColor=84D6E6" alt="Graph analytics" />
 </p>
-
-### Mobile &amp; Developer Tools
-
-<p align="center">
+<p align="left">
+  <strong>MOBILE &amp; DEVELOPER TOOLS</strong><br />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=111111" alt="Android" />&nbsp;
   <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose" />&nbsp;
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />&nbsp;
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />&nbsp;
   <img src="https://img.shields.io/badge/AI_Agent_Tooling-26334A?style=for-the-badge&amp;logo=githubactions&amp;logoColor=84D6E6" alt="AI agent tooling" />
 </p>
----
+
+<hr />
 
 ## Hackathon Wins
 
