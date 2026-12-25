@@ -3,11 +3,11 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=111a3d" alt="LinkedIn" /></a>
-  <a href="https://github.com/adithya6845/Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-Live%20site-0B1020?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=111a3d" alt="Portfolio" /></a>
-  <a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20hello-0B1020?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=111a3d" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=adithya6845&style=for-the-badge&color=8b5cf6&labelColor=0b1020&label=VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/adithya6845?label=FOLLOWERS&style=for-the-badge&logo=github&color=0b1020&labelColor=111a3d" alt="Followers" />
+  <a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-05070F?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=0a1026" alt="LinkedIn" /></a>
+  <a href="https://github.com/adithya6845/Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-Live%20site-05070F?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=0a1026" alt="Portfolio" /></a>
+  <a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20hello-05070F?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=0a1026" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=adithya6845&style=for-the-badge&color=22d3ee&labelColor=0a1026&label=VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/adithya6845?label=FOLLOWERS&style=for-the-badge&logo=github&color=05070F&labelColor=0a1026" alt="Followers" />
 </p>
 
 <table>
@@ -19,7 +19,7 @@
       </p>
       <p>
         <strong>3rd-year CSE (AI &amp; ML)</strong> undergrad at AMC Engineering College, Bengaluru.<br />
-        I turn ideas into working products: computer vision that watches the street, WebAR that puts objects on your table, digital twins that predict health, and AI agents that do the busywork. This season that shipped work earned <strong>12 hackathon podiums, 4 first places</strong> and <strong>₹1,17,500</strong> in prizes.
+        I turn ideas into working products: computer vision that watches the street, WebAR that puts objects on your table, digital twins that predict health, and AI agents that do the busywork. This season that shipped work earned <strong>12 hackathon podiums</strong> across national and campus hackathons.
       </p>
     </td>
     <td width="42%" valign="middle">
@@ -30,7 +30,7 @@
         <li><strong>Education:</strong> B.E. CSE (AI &amp; ML), 2024 – 2028</li>
         <li><strong>Internship:</strong> Engineer Intern, Vayu Aarambh Innovations (2026)</li>
         <li><strong>Focus:</strong> AI &amp; Vision · AR/VR · Full-Stack · Agentic AI</li>
-        <li><strong>2026 record:</strong> 12 podiums · 4 first places</li>
+        <li><strong>2026 record:</strong> 12 hackathon podiums</li>
       </ul>
     </td>
   </tr>
@@ -52,14 +52,12 @@
 A season of shipping under pressure across AI, AR/VR, healthcare, security, agentic AI and civic-tech tracks, at national and campus hackathons.
 
 <p align="center">
-  <img src="assets/hackathon-achievements.svg" alt="Adithya Kumar hackathon wins: 12 podiums, 4 first places, 1,17,500 rupees in prize money" width="100%" />
+  <img src="assets/hackathon-achievements.svg" alt="Adithya Kumar hackathon wins: 12 podiums across 2026 hackathons" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%A5%87%204%C3%97%20FIRST%20PLACE-F5C542?style=for-the-badge&labelColor=0b1020" alt="4 first places" />
-  <img src="https://img.shields.io/badge/%F0%9F%A5%88%206%C3%97%20SECOND%20PLACE-9DB4FF?style=for-the-badge&labelColor=0b1020" alt="6 second places" />
-  <img src="https://img.shields.io/badge/%F0%9F%A5%89%202%C3%97%20THIRD%20PLACE-F59E7B?style=for-the-badge&labelColor=0b1020" alt="2 third places" />
-  <img src="https://img.shields.io/badge/PRIZE%20MONEY-%E2%82%B91%2C17%2C500-F5C542?style=for-the-badge&labelColor=0b1020" alt="Prize money" />
+  <img src="https://img.shields.io/badge/%F0%9F%A5%88%206%C3%97%20SECOND%20PLACE-38BDF8?style=for-the-badge&labelColor=05070F" alt="6 second places" />
+  <img src="https://img.shields.io/badge/%F0%9F%A5%89%202%C3%97%20THIRD%20PLACE-FB923C?style=for-the-badge&labelColor=05070F" alt="2 third places" />
 </p>
 
 ---
@@ -81,18 +79,18 @@ A season of shipping under pressure across AI, AR/VR, healthcare, security, agen
   <summary><b>More projects</b></summary>
   <br />
   <p align="center">
-    <a href="https://github.com/adithya6845/Potholes-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Potholes-AI&theme=algolia&hide_border=true&bg_color=0b1020" alt="Potholes-AI" /></a>
-    <a href="https://github.com/adithya6845/CrimeGraph-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=CrimeGraph-AI&theme=algolia&hide_border=true&bg_color=0b1020" alt="CrimeGraph-AI" /></a>
-    <a href="https://github.com/adithya6845/AR_MENU"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=AR_MENU&theme=algolia&hide_border=true&bg_color=0b1020" alt="AR Bites" /></a>
-    <a href="https://github.com/adithya6845/smart_cctv_camera"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=smart_cctv_camera&theme=algolia&hide_border=true&bg_color=0b1020" alt="Synthetic Sentinel" /></a>
-    <a href="https://github.com/adithya6845/inkloom"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=inkloom&theme=algolia&hide_border=true&bg_color=0b1020" alt="Inkloom" /></a>
-    <a href="https://github.com/adithya6845/nasiko"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=nasiko&theme=algolia&hide_border=true&bg_color=0b1020" alt="Nasiko" /></a>
-    <a href="https://github.com/adithya6845/Predicted-Traffic-Density-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Predicted-Traffic-Density-System&theme=algolia&hide_border=true&bg_color=0b1020" alt="Predicted Traffic Density System" /></a>
-    <a href="https://github.com/adithya6845/Phishing-Email-Classifier"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Phishing-Email-Classifier&theme=algolia&hide_border=true&bg_color=0b1020" alt="Phishing Email Classifier" /></a>
-    <a href="https://github.com/adithya6845/Voice-based-Secure-Authentication"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Voice-based-Secure-Authentication&theme=algolia&hide_border=true&bg_color=0b1020" alt="Voice-based Secure Authentication" /></a>
-    <a href="https://github.com/adithya6845/Employee_Inventory_Mangement_System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Employee_Inventory_Mangement_System&theme=algolia&hide_border=true&bg_color=0b1020" alt="Employee Inventory" /></a>
-    <a href="https://github.com/adithya6845/build-with-gemma.-Track-3-"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=build-with-gemma.-Track-3-&theme=algolia&hide_border=true&bg_color=0b1020" alt="AI Growth Advisor (Gemma)" /></a>
-    <a href="https://github.com/adithya6845/campusconnect"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=campusconnect&theme=algolia&hide_border=true&bg_color=0b1020" alt="Campus Connect" /></a>
+    <a href="https://github.com/adithya6845/Potholes-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Potholes-AI&theme=algolia&hide_border=true&bg_color=05070F" alt="Potholes-AI" /></a>
+    <a href="https://github.com/adithya6845/CrimeGraph-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=CrimeGraph-AI&theme=algolia&hide_border=true&bg_color=05070F" alt="CrimeGraph-AI" /></a>
+    <a href="https://github.com/adithya6845/AR_MENU"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=AR_MENU&theme=algolia&hide_border=true&bg_color=05070F" alt="AR Bites" /></a>
+    <a href="https://github.com/adithya6845/smart_cctv_camera"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=smart_cctv_camera&theme=algolia&hide_border=true&bg_color=05070F" alt="Synthetic Sentinel" /></a>
+    <a href="https://github.com/adithya6845/inkloom"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=inkloom&theme=algolia&hide_border=true&bg_color=05070F" alt="Inkloom" /></a>
+    <a href="https://github.com/adithya6845/nasiko"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=nasiko&theme=algolia&hide_border=true&bg_color=05070F" alt="Nasiko" /></a>
+    <a href="https://github.com/adithya6845/Predicted-Traffic-Density-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Predicted-Traffic-Density-System&theme=algolia&hide_border=true&bg_color=05070F" alt="Predicted Traffic Density System" /></a>
+    <a href="https://github.com/adithya6845/Phishing-Email-Classifier"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Phishing-Email-Classifier&theme=algolia&hide_border=true&bg_color=05070F" alt="Phishing Email Classifier" /></a>
+    <a href="https://github.com/adithya6845/Voice-based-Secure-Authentication"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Voice-based-Secure-Authentication&theme=algolia&hide_border=true&bg_color=05070F" alt="Voice-based Secure Authentication" /></a>
+    <a href="https://github.com/adithya6845/Employee_Inventory_Mangement_System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Employee_Inventory_Mangement_System&theme=algolia&hide_border=true&bg_color=05070F" alt="Employee Inventory" /></a>
+    <a href="https://github.com/adithya6845/build-with-gemma.-Track-3-"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=build-with-gemma.-Track-3-&theme=algolia&hide_border=true&bg_color=05070F" alt="AI Growth Advisor (Gemma)" /></a>
+    <a href="https://github.com/adithya6845/campusconnect"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=campusconnect&theme=algolia&hide_border=true&bg_color=05070F" alt="Campus Connect" /></a>
   </p>
 </details>
 
@@ -134,15 +132,15 @@ A season of shipping under pressure across AI, AR/VR, healthcare, security, agen
 
 <p>
   <strong>Working with</strong><br /><br />
-  <img src="https://img.shields.io/badge/YOLOv8-0b1020?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLOv8" />
-  <img src="https://img.shields.io/badge/LLMs-0b1020?style=flat-square&logo=openai&logoColor=white" alt="LLMs" />
-  <img src="https://img.shields.io/badge/MCP-0b1020?style=flat-square" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/WebAR-0b1020?style=flat-square&logo=threedotjs&logoColor=white" alt="WebAR" />
-  <img src="https://img.shields.io/badge/Flask-0b1020?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Express-0b1020?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MySQL-0b1020?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/NetworkX-0b1020?style=flat-square" alt="NetworkX" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-0b1020?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/YOLOv8-05070F?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/LLMs-05070F?style=flat-square&logo=openai&logoColor=white" alt="LLMs" />
+  <img src="https://img.shields.io/badge/MCP-05070F?style=flat-square" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/WebAR-05070F?style=flat-square&logo=threedotjs&logoColor=white" alt="WebAR" />
+  <img src="https://img.shields.io/badge/Flask-05070F?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Express-05070F?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MySQL-05070F?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/NetworkX-05070F?style=flat-square" alt="NetworkX" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-05070F?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="28" height="28" alt="Docker" title="Docker" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="28" height="28" alt="Linux" title="Linux" />
 </p>
@@ -162,8 +160,8 @@ A season of shipping under pressure across AI, AR/VR, healthcare, security, agen
 ## GitHub in numbers
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=adithya6845&show_icons=true&include_all_commits=true&rank_icon=github&theme=algolia&hide_border=true&bg_color=0b1020" alt="GitHub statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithya6845&layout=compact&langs_count=8&theme=algolia&hide_border=true&bg_color=0b1020" alt="Top languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=adithya6845&show_icons=true&include_all_commits=true&rank_icon=github&theme=algolia&hide_border=true&bg_color=05070F" alt="GitHub statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithya6845&layout=compact&langs_count=8&theme=algolia&hide_border=true&bg_color=05070F" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -174,7 +172,7 @@ A season of shipping under pressure across AI, AR/VR, healthcare, security, agen
   <tr>
     <td width="30%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adithya6845&theme=algolia" alt="Stats card" width="100%" /></td>
     <td width="34%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adithya6845&theme=algolia&utcOffset=5.5" alt="Productive hours" width="100%" /></td>
-    <td width="36%"><img src="https://streak-stats.demolab.com/?user=adithya6845&theme=algolia&hide_border=true&background=0b1020&stroke=22d3ee&ring=8b5cf6&fire=8b5cf6&currStreakLabel=22d3ee&currStreakNum=ffffff&sideNums=ffffff&sideLabels=9db4ff&dates=9aa6cf" alt="Contribution streak" width="100%" /></td>
+    <td width="36%"><img src="https://streak-stats.demolab.com/?user=adithya6845&theme=algolia&hide_border=true&background=05070F&stroke=22d3ee&ring=38bdf8&fire=ffc845&currStreakLabel=22d3ee&currStreakNum=ffffff&sideNums=ffffff&sideLabels=38bdf8&dates=9aa6cf" alt="Contribution streak" width="100%" /></td>
   </tr>
 </table>
 
@@ -241,5 +239,5 @@ A season of shipping under pressure across AI, AR/VR, healthcare, security, agen
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,50:22d3ee,100:8b5cf6&height=110&section=footer&text=Thanks%20for%20visiting&fontSize=22&fontColor=e8eeff&fontAlignY=72" alt="Wave footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070F,50:22d3ee,100:38bdf8&height=110&section=footer&text=Thanks%20for%20visiting&fontSize=22&fontColor=e8eeff&fontAlignY=72" alt="Wave footer" width="100%" />
 </div>

@@ -16,16 +16,16 @@ AWARDS = [
     (2, "HACK ATTACK 2026", "AMC Engineering College, Bengaluru", "₹5,000"),
     (2, "HACKVERSE Hackathon", "AMC Engineering College, Bengaluru", "₹2,000"),
     (2, "Eureka Startup Pitching Ideathon", "AMC Engineering College, Bengaluru", "Goodies"),
-    (3, "Build Bengaluru Hackathon 2026", "Microsoft Luxor Office · + ₹10k credits", "₹5,500"),
+    (3, "Build Bengaluru Hackathon 2026", "Microsoft Luxor Office, Bengaluru", "₹5,500"),
     (3, "Hacktoberfest Hack Day 2026", "RV University · + Arduino Uno Q", "₹2,000"),
 ]
 
 PLACE_LABEL = {1: "1ST", 2: "2ND", 3: "3RD"}
 # place -> (badge fill, badge stroke, badge text, rank colour)
 PLACE_STYLE = {
-    1: ("#F5C542", "#FFE58A", "#1A1206", "#F5C542"),
-    2: ("#9DB4FF", "#C7D2FE", "#0B1020", "#9DB4FF"),
-    3: ("#F59E7B", "#FCD0AE", "#1A0E06", "#F59E7B"),
+    1: ("#FFC845", "#FFE08A", "#2A1A03", "#FFC845"),
+    2: ("#38BDF8", "#BAE6FD", "#061223", "#38BDF8"),
+    3: ("#FB923C", "#FED7AA", "#1A0E06", "#FB923C"),
 }
 
 W = 1200
@@ -43,13 +43,13 @@ SANS = "Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
 
 s = []
 a = s.append
-a(f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Adithya Kumar hackathon wins: 12 podiums, 4 first places, 117500 rupees in prizes">')
+a(f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Adithya Kumar hackathon wins: 12 podiums, 4 first places">')
 a('''<defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="''' + str(H) + '''" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#050814"/><stop offset="0.55" stop-color="#0C1326"/><stop offset="1" stop-color="#0A0E22"/>
+    <stop offset="0" stop-color="#05070F"/><stop offset="0.55" stop-color="#0A1026"/><stop offset="1" stop-color="#070A1A"/>
   </linearGradient>
   <linearGradient id="title" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#38BDF8"/>
   </linearGradient>
   <linearGradient id="bar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
     <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#5B6CFF"/><stop offset="1" stop-color="#8B5CF6"/>
@@ -82,7 +82,7 @@ a(f'<rect x="24" y="0" width="240" height="4" rx="2" fill="url(#bar)"/>')
 
 # Header
 a(f'<g font-family="{MONO}">')
-a(f'<text x="{PAD}" y="54" font-size="14" letter-spacing="3" fill="#7C8BB8">$ git log --author="adithya" --grep="won"</text>')
+a(f'<text x="{PAD}" y="54" font-size="14" letter-spacing="3" fill="#7FA3C8">$ git log --author="adithya" --grep="won"</text>')
 a(f'<text x="{PAD}" y="100" font-size="40" font-weight="800" letter-spacing="1" fill="url(#title)" font-family="{SANS}">HACKATHON WINS &amp; HONORS</text>')
 a(f'<rect x="{PAD+3}" y="114" width="10" height="10" fill="#38BDF8" class="pulse"/>')
 a('</g>')
@@ -91,19 +91,19 @@ a('</g>')
 chips = [
     ("12", "PODIUMS"),
     ("4", "FIRST PLACES"),
-    ("₹1.17L", "PRIZE MONEY"),
+    ("2026", "SEASON"),
 ]
 cx = 742
 for val, lab in chips:
     a(f'<rect x="{cx}" y="30" width="140" height="84" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.28"/>')
     a(f'<text x="{cx+70}" y="72" text-anchor="middle" font-family="{SANS}" font-size="30" font-weight="800" fill="#E0E7FF">{escape(val)}</text>')
-    a(f'<text x="{cx+70}" y="96" text-anchor="middle" font-family="{MONO}" font-size="11" letter-spacing="2" fill="#7DD3FC">{lab}</text>')
+    a(f'<text x="{cx+70}" y="96" text-anchor="middle" font-family="{MONO}" font-size="11" letter-spacing="2" fill="#22D3EE">{lab}</text>')
     cx += 150
 a(f'<text x="{PAD}" y="142" font-family="{SANS}" font-size="15" fill="#9AA6CF">2026 season · national &amp; campus hackathons · AI, AR/VR, healthcare, security &amp; agentic AI tracks</text>')
 a(f'<line x1="{PAD}" y1="{HEADER_H-10}" x2="{W-PAD}" y2="{HEADER_H-10}" stroke="#8B9CFF" stroke-opacity="0.5"/>')
 
 # Cards
-for i, (place, event, host, prize) in enumerate(AWARDS):
+for i, (place, event, host, _prize) in enumerate(AWARDS):
     col = i % 2
     row = i // 2
     x = PAD + col * (CARD_W + 16)
@@ -122,9 +122,8 @@ for i, (place, event, host, prize) in enumerate(AWARDS):
     size = 17 if len(event) <= 36 else 15
     a(f'<text x="{x+110}" y="{y+33}" font-family="{SANS}" font-size="{size}" font-weight="700" fill="#EEF2FF">{ev}</text>')
     a(f'<text x="{x+110}" y="{y+55}" font-family="{SANS}" font-size="12.5" fill="#8E9BC7">{escape(host)}</text>')
-    pw = len(prize) * 7.4 + 22
-    a(f'<rect x="{x+CARD_W-18-pw}" y="{y+CARD_H/2-12}" width="{pw}" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="{rank}" stroke-opacity="0.7"/>')
-    a(f'<text x="{x+CARD_W-18-pw/2}" y="{y+CARD_H/2+4.5}" text-anchor="middle" font-family="{MONO}" font-size="12" fill="{rank}">{escape(prize)}</text>')
+    if place == 1:
+        a(f'<text x="{x+CARD_W-22}" y="{y+CARD_H/2+5}" text-anchor="end" font-family="{MONO}" font-size="12" font-weight="800" letter-spacing="2" fill="{rank}">WINNER</text>')
     a('</g>')
 
 a('</g></svg>')
