@@ -14,6 +14,7 @@
       </p>
       <p>
         <a href="https://github.com/adithya6845"><img src="https://img.shields.io/badge/GitHub-adithya6845-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub profile" /></a>
+        <a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile" /></a>
         <a href="https://github.com/adithya6845/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Repository-0e7490?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio repository" /></a>
         <a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Adithya" /></a>
       </p>
