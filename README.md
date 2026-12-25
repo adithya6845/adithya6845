@@ -75,7 +75,3 @@
     <td width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithya6845&amp;layout=compact&amp;hide_border=true&amp;title_color=84D6E6&amp;text_color=CBD5E1&amp;bg_color=0C182E" alt="Top languages for adithya6845" width="100%" /></td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub contribution graph" width="100%" />
-</p>
