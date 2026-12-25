@@ -1,39 +1,40 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:3b82f6,100:0b1020&height=230&section=header&text=ADITHYA%20KUMAR&fontSize=52&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20AR%2FVR%20ENGINEER%20%7C%2012%C3%97%20HACKATHON%20PODIUMS&descAlignY=60&descSize=16" alt="Adithya Kumar — AI & AR/VR Engineer, 12x Hackathon Podiums" width="100%" />
+  <img src="assets/profile-hero.svg" alt="Adithya Kumar — AI and AR/VR Engineer, 12x hackathon winner" width="100%" />
 </div>
 
 <p align="center">
-  <img src="assets/code-tags-loop.gif" alt="Three code-tag icons animate as their slashes blink away and return" width="100%" />
+  <a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=111a3d" alt="LinkedIn" /></a>
+  <a href="https://github.com/adithya6845/Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-Live%20site-0B1020?style=for-the-badge&logo=vercel&logoColor=22D3EE&labelColor=111a3d" alt="Portfolio" /></a>
+  <a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20hello-0B1020?style=for-the-badge&logo=gmail&logoColor=22D3EE&labelColor=111a3d" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=adithya6845&style=for-the-badge&color=8b5cf6&labelColor=0b1020&label=VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/adithya6845?label=FOLLOWERS&style=for-the-badge&logo=github&color=0b1020&labelColor=111a3d" alt="Followers" />
 </p>
 
 <table>
   <tr>
-    <td width="62%" valign="middle">
+    <td width="58%" valign="middle">
       <h2>Hello there, fellow &lt;coder /&gt;!</h2>
       <p>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2800&pause=900&color=38BDF8&center=false&vCenter=true&width=650&lines=Hello+there,+fellow+%3Ccoder+%2F%3E%21;AI+%26+AR%2FVR+Engineer+from+Bengaluru;12%C3%97+Hackathon+Podium+Winner+in+2026;Building+AI+%26+AR+products+end+to+end" alt="Animated coder greeting followed by AI and AR/VR descriptions" />
+        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2800&pause=900&color=22D3EE&center=false&vCenter=true&width=600&lines=Hello+there,+fellow+%3Ccoder+%2F%3E%21;AI+%26+AR%2FVR+Engineer;Computer+vision+%2B+WebAR+builder;Agentic+AI+and+full-stack+products" alt="Animated greeting" />
       </p>
       <p>
         <strong>3rd-year CSE (AI &amp; ML)</strong> undergrad at AMC Engineering College, Bengaluru.<br />
-        I build and ship <strong>AI, computer-vision, AR and full-stack products</strong>, from the first hackathon prototype to a live deployment. This season that work earned <strong>12 podiums, 4 first places</strong> and <strong>₹1,17,500</strong> in prize money.
-      </p>
-      <p>
-        <a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=1a2150" alt="LinkedIn profile" /></a>
-        <a href="https://github.com/adithya6845/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Live%20site-0B1020?style=for-the-badge&logo=vercel&logoColor=38BDF8&labelColor=1a2150" alt="Portfolio site" /></a>
-        <a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0B1020?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=1a2150" alt="Email Adithya" /></a>
+        I turn ideas into working products: computer vision that watches the street, WebAR that puts objects on your table, digital twins that predict health, and AI agents that do the busywork. This season that shipped work earned <strong>12 hackathon podiums, 4 first places</strong> and <strong>₹1,17,500</strong> in prizes.
       </p>
     </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="assets/profile-mascot-optimized.png" alt="Illustrated blue-violet robot developer working at a laptop" width="300" />
+    <td width="42%" valign="middle">
+      <h4>Quick facts</h4>
+      <ul>
+        <li><strong>Role:</strong> AI &amp; AR/VR Engineer, Full-Stack Developer</li>
+        <li><strong>Base:</strong> Bengaluru, Karnataka, India</li>
+        <li><strong>Education:</strong> B.E. CSE (AI &amp; ML), 2024 – 2028</li>
+        <li><strong>Internship:</strong> Engineer Intern, Vayu Aarambh Innovations (2026)</li>
+        <li><strong>Focus:</strong> AI &amp; Vision · AR/VR · Full-Stack · Agentic AI</li>
+        <li><strong>2026 record:</strong> 12 podiums · 4 first places</li>
+      </ul>
     </td>
   </tr>
 </table>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=adithya6845&style=for-the-badge&color=7c3aed&labelColor=0b1020&label=PROFILE%20VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/adithya6845?label=Followers&style=for-the-badge&logo=github&color=0b1020&labelColor=1a2150" alt="GitHub followers" />
-  <img src="https://img.shields.io/badge/AMC%20Engineering%20College-CSE%20AI%20%26%20ML-0b1020?style=for-the-badge&labelColor=1a2150" alt="AMC Engineering College, CSE AI & ML" />
-</div>
 
 <p align="center">
   <a href="#hackathon-wins">Wins</a> ·
@@ -56,9 +57,9 @@ A season of shipping under pressure across AI, AR/VR, healthcare, security, agen
 
 <p align="center">
   <img src="https://img.shields.io/badge/%F0%9F%A5%87%204%C3%97%20FIRST%20PLACE-F5C542?style=for-the-badge&labelColor=0b1020" alt="4 first places" />
-  <img src="https://img.shields.io/badge/%F0%9F%A5%88%206%C3%97%20SECOND%20PLACE-7DD3FC?style=for-the-badge&labelColor=0b1020" alt="6 second places" />
+  <img src="https://img.shields.io/badge/%F0%9F%A5%88%206%C3%97%20SECOND%20PLACE-9DB4FF?style=for-the-badge&labelColor=0b1020" alt="6 second places" />
   <img src="https://img.shields.io/badge/%F0%9F%A5%89%202%C3%97%20THIRD%20PLACE-F59E7B?style=for-the-badge&labelColor=0b1020" alt="2 third places" />
-  <img src="https://img.shields.io/badge/PRIZE%20MONEY-%E2%82%B91%2C17%2C500-A78BFA?style=for-the-badge&labelColor=0b1020" alt="1,17,500 rupees prize money" />
+  <img src="https://img.shields.io/badge/PRIZE%20MONEY-%E2%82%B91%2C17%2C500-F5C542?style=for-the-badge&labelColor=0b1020" alt="Prize money" />
 </p>
 
 ---
@@ -80,18 +81,18 @@ A season of shipping under pressure across AI, AR/VR, healthcare, security, agen
   <summary><b>More projects</b></summary>
   <br />
   <p align="center">
-    <a href="https://github.com/adithya6845/Potholes-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Potholes-AI&theme=algolia&hide_border=true" alt="Potholes-AI" /></a>
-    <a href="https://github.com/adithya6845/CrimeGraph-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=CrimeGraph-AI&theme=algolia&hide_border=true" alt="CrimeGraph-AI" /></a>
-    <a href="https://github.com/adithya6845/AR_MENU"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=AR_MENU&theme=algolia&hide_border=true" alt="AR Bites" /></a>
-    <a href="https://github.com/adithya6845/smart_cctv_camera"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=smart_cctv_camera&theme=algolia&hide_border=true" alt="Synthetic Sentinel" /></a>
-    <a href="https://github.com/adithya6845/inkloom"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=inkloom&theme=algolia&hide_border=true" alt="Inkloom" /></a>
-    <a href="https://github.com/adithya6845/nasiko"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=nasiko&theme=algolia&hide_border=true" alt="Nasiko" /></a>
-    <a href="https://github.com/adithya6845/Predicted-Traffic-Density-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Predicted-Traffic-Density-System&theme=algolia&hide_border=true" alt="Predicted Traffic Density System" /></a>
-    <a href="https://github.com/adithya6845/Phishing-Email-Classifier"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Phishing-Email-Classifier&theme=algolia&hide_border=true" alt="Phishing Email Classifier" /></a>
-    <a href="https://github.com/adithya6845/Voice-based-Secure-Authentication"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Voice-based-Secure-Authentication&theme=algolia&hide_border=true" alt="Voice-based Secure Authentication" /></a>
-    <a href="https://github.com/adithya6845/Employee_Inventory_Mangement_System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Employee_Inventory_Mangement_System&theme=algolia&hide_border=true" alt="Employee Inventory" /></a>
-    <a href="https://github.com/adithya6845/build-with-gemma.-Track-3-"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=build-with-gemma.-Track-3-&theme=algolia&hide_border=true" alt="AI Growth Advisor (Gemma)" /></a>
-    <a href="https://github.com/adithya6845/campusconnect"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=campusconnect&theme=algolia&hide_border=true" alt="Campus Connect" /></a>
+    <a href="https://github.com/adithya6845/Potholes-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Potholes-AI&theme=algolia&hide_border=true&bg_color=0b1020" alt="Potholes-AI" /></a>
+    <a href="https://github.com/adithya6845/CrimeGraph-AI"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=CrimeGraph-AI&theme=algolia&hide_border=true&bg_color=0b1020" alt="CrimeGraph-AI" /></a>
+    <a href="https://github.com/adithya6845/AR_MENU"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=AR_MENU&theme=algolia&hide_border=true&bg_color=0b1020" alt="AR Bites" /></a>
+    <a href="https://github.com/adithya6845/smart_cctv_camera"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=smart_cctv_camera&theme=algolia&hide_border=true&bg_color=0b1020" alt="Synthetic Sentinel" /></a>
+    <a href="https://github.com/adithya6845/inkloom"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=inkloom&theme=algolia&hide_border=true&bg_color=0b1020" alt="Inkloom" /></a>
+    <a href="https://github.com/adithya6845/nasiko"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=nasiko&theme=algolia&hide_border=true&bg_color=0b1020" alt="Nasiko" /></a>
+    <a href="https://github.com/adithya6845/Predicted-Traffic-Density-System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Predicted-Traffic-Density-System&theme=algolia&hide_border=true&bg_color=0b1020" alt="Predicted Traffic Density System" /></a>
+    <a href="https://github.com/adithya6845/Phishing-Email-Classifier"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Phishing-Email-Classifier&theme=algolia&hide_border=true&bg_color=0b1020" alt="Phishing Email Classifier" /></a>
+    <a href="https://github.com/adithya6845/Voice-based-Secure-Authentication"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Voice-based-Secure-Authentication&theme=algolia&hide_border=true&bg_color=0b1020" alt="Voice-based Secure Authentication" /></a>
+    <a href="https://github.com/adithya6845/Employee_Inventory_Mangement_System"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=Employee_Inventory_Mangement_System&theme=algolia&hide_border=true&bg_color=0b1020" alt="Employee Inventory" /></a>
+    <a href="https://github.com/adithya6845/build-with-gemma.-Track-3-"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=build-with-gemma.-Track-3-&theme=algolia&hide_border=true&bg_color=0b1020" alt="AI Growth Advisor (Gemma)" /></a>
+    <a href="https://github.com/adithya6845/campusconnect"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=adithya6845&repo=campusconnect&theme=algolia&hide_border=true&bg_color=0b1020" alt="Campus Connect" /></a>
   </p>
 </details>
 
@@ -173,7 +174,7 @@ A season of shipping under pressure across AI, AR/VR, healthcare, security, agen
   <tr>
     <td width="30%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adithya6845&theme=algolia" alt="Stats card" width="100%" /></td>
     <td width="34%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adithya6845&theme=algolia&utcOffset=5.5" alt="Productive hours" width="100%" /></td>
-    <td width="36%"><img src="https://streak-stats.demolab.com/?user=adithya6845&theme=algolia&hide_border=true&background=0b1020&stroke=3b82f6&ring=7c3aed&fire=a78bfa&currStreakLabel=38bdf8&currStreakNum=ffffff&sideNums=ffffff&sideLabels=7dd3fc&dates=9aa6cf" alt="Contribution streak" width="100%" /></td>
+    <td width="36%"><img src="https://streak-stats.demolab.com/?user=adithya6845&theme=algolia&hide_border=true&background=0b1020&stroke=22d3ee&ring=8b5cf6&fire=8b5cf6&currStreakLabel=22d3ee&currStreakNum=ffffff&sideNums=ffffff&sideLabels=9db4ff&dates=9aa6cf" alt="Contribution streak" width="100%" /></td>
   </tr>
 </table>
 
@@ -228,24 +229,17 @@ A season of shipping under pressure across AI, AR/VR, healthcare, security, agen
 <details>
   <summary>How this profile is maintained</summary>
   <br />
-  This repository holds the profile README, its local artwork, the generated award graphic and the workflows that refresh the contribution visuals. There is no application package or test suite; edit <code>README.md</code> or the files in <code>assets/</code> directly.
+  This repository holds the profile README, its generated artwork and the workflows that refresh the contribution visuals. Edit <code>README.md</code> or the files in <code>assets/</code> directly.
   <ul>
-    <li><code>assets/gen_hackathon_svg.py</code> builds <code>assets/hackathon-achievements.svg</code>. Keep its <code>AWARDS</code> list in sync with the awards in the <a href="https://github.com/adithya6845/Portfolio">Portfolio</a> repository, then run <code>python3 assets/gen_hackathon_svg.py</code>.</li>
-    <li><code>.github/workflows/profile-3d-contrib.yml</code> generates the 3D calendar daily (04:23 UTC) and on manual dispatch, then commits changed SVGs to <code>main</code>.</li>
-    <li><code>.github/workflows/profile-animations.yml</code> generates the snake and arcade graphs daily (03:17 UTC), on relevant pushes to <code>main</code>, and on manual dispatch, publishing them to the <code>output</code> branch.</li>
+    <li><code>assets/gen_hero_svg.py</code> builds <code>assets/profile-hero.svg</code> from the <code>NAME</code>, <code>ROLE</code>, <code>PILLS</code> and <code>FOOTER</code> values at the top of the script.</li>
+    <li><code>assets/gen_hackathon_svg.py</code> builds <code>assets/hackathon-achievements.svg</code>. Keep its <code>AWARDS</code> list in sync with the awards in the <a href="https://github.com/adithya6845/Portfolio">Portfolio</a> repository.</li>
+    <li><code>.github/workflows/profile-3d-contrib.yml</code> and <code>.github/workflows/profile-animations.yml</code> refresh the 3D calendar and the snake and arcade graphs on a daily schedule.</li>
   </ul>
+  After editing either script, run <code>python3 assets/gen_hero_svg.py</code> or <code>python3 assets/gen_hackathon_svg.py</code> and commit the regenerated SVG.
 </details>
 
 ---
 
 <div align="center">
-  <sub>Thanks for visiting. Each repository README covers its own current scope and setup.</sub>
-</div>
-
-<p align="center">
-  <a href="#">Back to top ↑</a>
-</p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,50:3b82f6,100:7c3aed&height=100&section=footer" alt="Wave footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,50:22d3ee,100:8b5cf6&height=110&section=footer&text=Thanks%20for%20visiting&fontSize=22&fontColor=e8eeff&fontAlignY=72" alt="Wave footer" width="100%" />
 </div>

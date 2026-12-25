@@ -1,18 +1,18 @@
 <svg width="1200" height="698" viewBox="0 0 1200 698" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Adithya Kumar hackathon wins: 12 podiums, 4 first places, 117500 rupees in prizes">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="698" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#0B1020"/><stop offset="0.55" stop-color="#0E1530"/><stop offset="1" stop-color="#130F2E"/>
+    <stop offset="0" stop-color="#050814"/><stop offset="0.55" stop-color="#0C1326"/><stop offset="1" stop-color="#0A0E22"/>
   </linearGradient>
   <linearGradient id="title" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#38BDF8"/>
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
   </linearGradient>
   <linearGradient id="bar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#7C3AED"/><stop offset="0.5" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/>
+    <stop offset="0" stop-color="#22D3EE"/><stop offset="0.5" stop-color="#5B6CFF"/><stop offset="1" stop-color="#8B5CF6"/>
   </linearGradient>
   <linearGradient id="sweep" x1="0" y1="0" x2="160" y2="0" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#7C3AED" stop-opacity="0"/>
-    <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.18"/>
-    <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#7DD3FC" stop-opacity="0.12"/>
+    <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
   </linearGradient>
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
     <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
@@ -31,154 +31,154 @@
 <g clip-path="url(#clip)">
 <rect width="1200" height="698" fill="url(#bg)"/>
 <g class="sweep"><rect y="0" width="160" height="698" fill="url(#sweep)"/></g>
-<rect x="1" y="1" width="1198" height="696" rx="16" fill="none" stroke="#2B3560"/>
+<rect x="1" y="1" width="1198" height="696" rx="16" fill="none" stroke="#8B9CFF" stroke-opacity="0.5"/>
 <rect x="24" y="0" width="240" height="4" rx="2" fill="url(#bar)"/>
 <g font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace">
 <text x="24" y="54" font-size="14" letter-spacing="3" fill="#7C8BB8">$ git log --author="adithya" --grep="won"</text>
 <text x="24" y="100" font-size="40" font-weight="800" letter-spacing="1" fill="url(#title)" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">HACKATHON WINS &amp; HONORS</text>
 <rect x="27" y="114" width="10" height="10" fill="#38BDF8" class="pulse"/>
 </g>
-<rect x="742" y="30" width="140" height="84" rx="12" fill="#141B3D" stroke="#33407A"/>
+<rect x="742" y="30" width="140" height="84" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.28"/>
 <text x="812" y="72" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#E0E7FF">12</text>
 <text x="812" y="96" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#7DD3FC">PODIUMS</text>
-<rect x="892" y="30" width="140" height="84" rx="12" fill="#141B3D" stroke="#33407A"/>
+<rect x="892" y="30" width="140" height="84" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.28"/>
 <text x="962" y="72" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#E0E7FF">4</text>
 <text x="962" y="96" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#7DD3FC">FIRST PLACES</text>
-<rect x="1042" y="30" width="140" height="84" rx="12" fill="#141B3D" stroke="#33407A"/>
+<rect x="1042" y="30" width="140" height="84" rx="12" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.28"/>
 <text x="1112" y="72" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="800" fill="#E0E7FF">₹1.17L</text>
 <text x="1112" y="96" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2" fill="#7DD3FC">PRIZE MONEY</text>
 <text x="24" y="142" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#9AA6CF">2026 season · national &amp; campus hackathons · AI, AR/VR, healthcare, security &amp; agentic AI tracks</text>
-<line x1="24" y1="140" x2="1176" y2="140" stroke="#2B3560"/>
+<line x1="24" y1="140" x2="1176" y2="140" stroke="#8B9CFF" stroke-opacity="0.5"/>
 <g>
-<rect x="24" y="150" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
+<rect x="24" y="150" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
 <rect x="24" y="162" width="4" height="50" rx="2" fill="#F5C542"/>
 <rect x="42" y="169" width="58" height="36" rx="8" fill="#F5C542" class="glow"/>
 <text x="71" y="193" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#1A1206">1ST</text>
 <path d="M116 172 h12 v4 a6 6 0 0 1 -12 0 z M116 175 h-3 a3 3 0 0 0 3 3 M128 175 h3 a3 3 0 0 1 -3 3 M122 181 v3" stroke="#F5C542" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="134" y="183" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">Build Bengaluru 2.0</text>
 <text x="134" y="205" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">Newton School of Technology, Bengaluru</text>
-<rect x="500.2" y="175.0" width="73.80000000000001" height="24" rx="12" fill="#0B1020" stroke="#F5C542" stroke-opacity="0.55"/>
+<rect x="500.2" y="175.0" width="73.80000000000001" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#F5C542" stroke-opacity="0.7"/>
 <text x="537.1" y="191.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F5C542">₹25,000</text>
 </g>
 <g>
-<rect x="608" y="150" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
+<rect x="608" y="150" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
 <rect x="608" y="162" width="4" height="50" rx="2" fill="#F5C542"/>
 <rect x="626" y="169" width="58" height="36" rx="8" fill="#F5C542" class="glow"/>
 <text x="655" y="193" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#1A1206">1ST</text>
 <path d="M700 172 h12 v4 a6 6 0 0 1 -12 0 z M700 175 h-3 a3 3 0 0 0 3 3 M712 175 h3 a3 3 0 0 1 -3 3 M706 181 v3" stroke="#F5C542" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="718" y="183" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">Virtuovation 2.0 · AR/VR</text>
 <text x="718" y="205" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">BNM Institute of Technology, Bengaluru</text>
-<rect x="1084.2" y="175.0" width="73.80000000000001" height="24" rx="12" fill="#0B1020" stroke="#F5C542" stroke-opacity="0.55"/>
+<rect x="1084.2" y="175.0" width="73.80000000000001" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#F5C542" stroke-opacity="0.7"/>
 <text x="1121.1" y="191.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F5C542">₹20,000</text>
 </g>
 <g>
-<rect x="24" y="236" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
+<rect x="24" y="236" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
 <rect x="24" y="248" width="4" height="50" rx="2" fill="#F5C542"/>
 <rect x="42" y="255" width="58" height="36" rx="8" fill="#F5C542" class="glow"/>
 <text x="71" y="279" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#1A1206">1ST</text>
 <path d="M116 258 h12 v4 a6 6 0 0 1 -12 0 z M116 261 h-3 a3 3 0 0 0 3 3 M128 261 h3 a3 3 0 0 1 -3 3 M122 267 v3" stroke="#F5C542" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="134" y="269" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">Best Use of Gemma 4 · Hacktoberfest</text>
 <text x="134" y="291" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">KrowdKraft, Bengaluru · + Arduino Uno Q</text>
-<rect x="500.2" y="261.0" width="73.80000000000001" height="24" rx="12" fill="#0B1020" stroke="#F5C542" stroke-opacity="0.55"/>
+<rect x="500.2" y="261.0" width="73.80000000000001" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#F5C542" stroke-opacity="0.7"/>
 <text x="537.1" y="277.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F5C542">₹10,000</text>
 </g>
 <g>
-<rect x="608" y="236" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
+<rect x="608" y="236" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
 <rect x="608" y="248" width="4" height="50" rx="2" fill="#F5C542"/>
 <rect x="626" y="255" width="58" height="36" rx="8" fill="#F5C542" class="glow"/>
 <text x="655" y="279" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#1A1206">1ST</text>
 <path d="M700 258 h12 v4 a6 6 0 0 1 -12 0 z M700 261 h-3 a3 3 0 0 0 3 3 M712 261 h3 a3 3 0 0 1 -3 3 M706 267 v3" stroke="#F5C542" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="718" y="269" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">GenBLAZE 2026</text>
 <text x="718" y="291" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">AMC Engineering College, Bengaluru</text>
-<rect x="1091.6" y="261.0" width="66.4" height="24" rx="12" fill="#0B1020" stroke="#F5C542" stroke-opacity="0.55"/>
+<rect x="1091.6" y="261.0" width="66.4" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#F5C542" stroke-opacity="0.7"/>
 <text x="1124.8" y="277.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F5C542">₹8,000</text>
 </g>
 <g>
-<rect x="24" y="322" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
-<rect x="24" y="334" width="4" height="50" rx="2" fill="#7DD3FC"/>
-<rect x="42" y="341" width="58" height="36" rx="8" fill="#7DD3FC" class="glow"/>
+<rect x="24" y="322" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
+<rect x="24" y="334" width="4" height="50" rx="2" fill="#9DB4FF"/>
+<rect x="42" y="341" width="58" height="36" rx="8" fill="#9DB4FF" class="glow"/>
 <text x="71" y="365" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#0B1020">2ND</text>
-<path d="M116 344 h12 v4 a6 6 0 0 1 -12 0 z M116 347 h-3 a3 3 0 0 0 3 3 M128 347 h3 a3 3 0 0 1 -3 3 M122 353 v3" stroke="#7DD3FC" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M116 344 h12 v4 a6 6 0 0 1 -12 0 z M116 347 h-3 a3 3 0 0 0 3 3 M128 347 h3 a3 3 0 0 1 -3 3 M122 353 v3" stroke="#9DB4FF" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="134" y="355" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">Code Spark 2026</text>
 <text x="134" y="377" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">AMC Engineering College, Bengaluru</text>
-<rect x="500.2" y="347.0" width="73.80000000000001" height="24" rx="12" fill="#0B1020" stroke="#7DD3FC" stroke-opacity="0.55"/>
-<text x="537.1" y="363.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#7DD3FC">₹20,000</text>
+<rect x="500.2" y="347.0" width="73.80000000000001" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#9DB4FF" stroke-opacity="0.7"/>
+<text x="537.1" y="363.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9DB4FF">₹20,000</text>
 </g>
 <g>
-<rect x="608" y="322" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
-<rect x="608" y="334" width="4" height="50" rx="2" fill="#7DD3FC"/>
-<rect x="626" y="341" width="58" height="36" rx="8" fill="#7DD3FC" class="glow"/>
+<rect x="608" y="322" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
+<rect x="608" y="334" width="4" height="50" rx="2" fill="#9DB4FF"/>
+<rect x="626" y="341" width="58" height="36" rx="8" fill="#9DB4FF" class="glow"/>
 <text x="655" y="365" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#0B1020">2ND</text>
-<path d="M700 344 h12 v4 a6 6 0 0 1 -12 0 z M700 347 h-3 a3 3 0 0 0 3 3 M712 347 h3 a3 3 0 0 1 -3 3 M706 353 v3" stroke="#7DD3FC" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M700 344 h12 v4 a6 6 0 0 1 -12 0 z M700 347 h-3 a3 3 0 0 0 3 3 M712 347 h3 a3 3 0 0 1 -3 3 M706 353 v3" stroke="#9DB4FF" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="718" y="355" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">ImpactX 2026 · Agentic AI</text>
 <text x="718" y="377" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">RNSIT, Bengaluru</text>
-<rect x="1084.2" y="347.0" width="73.80000000000001" height="24" rx="12" fill="#0B1020" stroke="#7DD3FC" stroke-opacity="0.55"/>
-<text x="1121.1" y="363.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#7DD3FC">₹10,000</text>
+<rect x="1084.2" y="347.0" width="73.80000000000001" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#9DB4FF" stroke-opacity="0.7"/>
+<text x="1121.1" y="363.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9DB4FF">₹10,000</text>
 </g>
 <g>
-<rect x="24" y="408" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
-<rect x="24" y="420" width="4" height="50" rx="2" fill="#7DD3FC"/>
-<rect x="42" y="427" width="58" height="36" rx="8" fill="#7DD3FC" class="glow"/>
+<rect x="24" y="408" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
+<rect x="24" y="420" width="4" height="50" rx="2" fill="#9DB4FF"/>
+<rect x="42" y="427" width="58" height="36" rx="8" fill="#9DB4FF" class="glow"/>
 <text x="71" y="451" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#0B1020">2ND</text>
-<path d="M116 430 h12 v4 a6 6 0 0 1 -12 0 z M116 433 h-3 a3 3 0 0 0 3 3 M128 433 h3 a3 3 0 0 1 -3 3 M122 439 v3" stroke="#7DD3FC" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M116 430 h12 v4 a6 6 0 0 1 -12 0 z M116 433 h-3 a3 3 0 0 0 3 3 M128 433 h3 a3 3 0 0 1 -3 3 M122 439 v3" stroke="#9DB4FF" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="134" y="441" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">Nasiko Build-A-Thon 2026</text>
 <text x="134" y="463" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">DronaHQ Recognition, Bengaluru</text>
-<rect x="441.0" y="433.0" width="133.0" height="24" rx="12" fill="#0B1020" stroke="#7DD3FC" stroke-opacity="0.55"/>
-<text x="507.5" y="449.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#7DD3FC">₹10,000 credits</text>
+<rect x="441.0" y="433.0" width="133.0" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#9DB4FF" stroke-opacity="0.7"/>
+<text x="507.5" y="449.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9DB4FF">₹10,000 credits</text>
 </g>
 <g>
-<rect x="608" y="408" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
-<rect x="608" y="420" width="4" height="50" rx="2" fill="#7DD3FC"/>
-<rect x="626" y="427" width="58" height="36" rx="8" fill="#7DD3FC" class="glow"/>
+<rect x="608" y="408" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
+<rect x="608" y="420" width="4" height="50" rx="2" fill="#9DB4FF"/>
+<rect x="626" y="427" width="58" height="36" rx="8" fill="#9DB4FF" class="glow"/>
 <text x="655" y="451" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#0B1020">2ND</text>
-<path d="M700 430 h12 v4 a6 6 0 0 1 -12 0 z M700 433 h-3 a3 3 0 0 0 3 3 M712 433 h3 a3 3 0 0 1 -3 3 M706 439 v3" stroke="#7DD3FC" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M700 430 h12 v4 a6 6 0 0 1 -12 0 z M700 433 h-3 a3 3 0 0 0 3 3 M712 433 h3 a3 3 0 0 1 -3 3 M706 439 v3" stroke="#9DB4FF" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="718" y="441" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">HACK ATTACK 2026</text>
 <text x="718" y="463" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">AMC Engineering College, Bengaluru</text>
-<rect x="1091.6" y="433.0" width="66.4" height="24" rx="12" fill="#0B1020" stroke="#7DD3FC" stroke-opacity="0.55"/>
-<text x="1124.8" y="449.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#7DD3FC">₹5,000</text>
+<rect x="1091.6" y="433.0" width="66.4" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#9DB4FF" stroke-opacity="0.7"/>
+<text x="1124.8" y="449.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9DB4FF">₹5,000</text>
 </g>
 <g>
-<rect x="24" y="494" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
-<rect x="24" y="506" width="4" height="50" rx="2" fill="#7DD3FC"/>
-<rect x="42" y="513" width="58" height="36" rx="8" fill="#7DD3FC" class="glow"/>
+<rect x="24" y="494" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
+<rect x="24" y="506" width="4" height="50" rx="2" fill="#9DB4FF"/>
+<rect x="42" y="513" width="58" height="36" rx="8" fill="#9DB4FF" class="glow"/>
 <text x="71" y="537" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#0B1020">2ND</text>
-<path d="M116 516 h12 v4 a6 6 0 0 1 -12 0 z M116 519 h-3 a3 3 0 0 0 3 3 M128 519 h3 a3 3 0 0 1 -3 3 M122 525 v3" stroke="#7DD3FC" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M116 516 h12 v4 a6 6 0 0 1 -12 0 z M116 519 h-3 a3 3 0 0 0 3 3 M128 519 h3 a3 3 0 0 1 -3 3 M122 525 v3" stroke="#9DB4FF" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="134" y="527" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">HACKVERSE Hackathon</text>
 <text x="134" y="549" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">AMC Engineering College, Bengaluru</text>
-<rect x="507.6" y="519.0" width="66.4" height="24" rx="12" fill="#0B1020" stroke="#7DD3FC" stroke-opacity="0.55"/>
-<text x="540.8" y="535.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#7DD3FC">₹2,000</text>
+<rect x="507.6" y="519.0" width="66.4" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#9DB4FF" stroke-opacity="0.7"/>
+<text x="540.8" y="535.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9DB4FF">₹2,000</text>
 </g>
 <g>
-<rect x="608" y="494" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
-<rect x="608" y="506" width="4" height="50" rx="2" fill="#7DD3FC"/>
-<rect x="626" y="513" width="58" height="36" rx="8" fill="#7DD3FC" class="glow"/>
+<rect x="608" y="494" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
+<rect x="608" y="506" width="4" height="50" rx="2" fill="#9DB4FF"/>
+<rect x="626" y="513" width="58" height="36" rx="8" fill="#9DB4FF" class="glow"/>
 <text x="655" y="537" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#0B1020">2ND</text>
-<path d="M700 516 h12 v4 a6 6 0 0 1 -12 0 z M700 519 h-3 a3 3 0 0 0 3 3 M712 519 h3 a3 3 0 0 1 -3 3 M706 525 v3" stroke="#7DD3FC" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<path d="M700 516 h12 v4 a6 6 0 0 1 -12 0 z M700 519 h-3 a3 3 0 0 0 3 3 M712 519 h3 a3 3 0 0 1 -3 3 M706 525 v3" stroke="#9DB4FF" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="718" y="527" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">Eureka Startup Pitching Ideathon</text>
 <text x="718" y="549" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">AMC Engineering College, Bengaluru</text>
-<rect x="1084.2" y="519.0" width="73.80000000000001" height="24" rx="12" fill="#0B1020" stroke="#7DD3FC" stroke-opacity="0.55"/>
-<text x="1121.1" y="535.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#7DD3FC">Goodies</text>
+<rect x="1084.2" y="519.0" width="73.80000000000001" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#9DB4FF" stroke-opacity="0.7"/>
+<text x="1121.1" y="535.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#9DB4FF">Goodies</text>
 </g>
 <g>
-<rect x="24" y="580" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
+<rect x="24" y="580" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
 <rect x="24" y="592" width="4" height="50" rx="2" fill="#F59E7B"/>
 <rect x="42" y="599" width="58" height="36" rx="8" fill="#F59E7B" class="glow"/>
 <text x="71" y="623" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#1A0E06">3RD</text>
 <path d="M116 602 h12 v4 a6 6 0 0 1 -12 0 z M116 605 h-3 a3 3 0 0 0 3 3 M128 605 h3 a3 3 0 0 1 -3 3 M122 611 v3" stroke="#F59E7B" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="134" y="613" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">Build Bengaluru Hackathon 2026</text>
 <text x="134" y="635" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">Microsoft Luxor Office · + ₹10k credits</text>
-<rect x="507.6" y="605.0" width="66.4" height="24" rx="12" fill="#0B1020" stroke="#F59E7B" stroke-opacity="0.55"/>
+<rect x="507.6" y="605.0" width="66.4" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#F59E7B" stroke-opacity="0.7"/>
 <text x="540.8" y="621.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F59E7B">₹5,500</text>
 </g>
 <g>
-<rect x="608" y="580" width="568" height="74" rx="12" fill="#111837" stroke="#26305C"/>
+<rect x="608" y="580" width="568" height="74" rx="12" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.2"/>
 <rect x="608" y="592" width="4" height="50" rx="2" fill="#F59E7B"/>
 <rect x="626" y="599" width="58" height="36" rx="8" fill="#F59E7B" class="glow"/>
 <text x="655" y="623" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#1A0E06">3RD</text>
 <path d="M700 602 h12 v4 a6 6 0 0 1 -12 0 z M700 605 h-3 a3 3 0 0 0 3 3 M712 605 h3 a3 3 0 0 1 -3 3 M706 611 v3" stroke="#F59E7B" stroke-width="1.6" fill="none" stroke-linecap="round"/>
 <text x="718" y="613" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#EEF2FF">Hacktoberfest Hack Day 2026</text>
 <text x="718" y="635" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#8E9BC7">RV University · + Arduino Uno Q</text>
-<rect x="1091.6" y="605.0" width="66.4" height="24" rx="12" fill="#0B1020" stroke="#F59E7B" stroke-opacity="0.55"/>
+<rect x="1091.6" y="605.0" width="66.4" height="24" rx="12" fill="#060A18" fill-opacity="0.8" stroke="#F59E7B" stroke-opacity="0.7"/>
 <text x="1124.8" y="621.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#F59E7B">₹2,000</text>
 </g>
 </g></svg>
