@@ -93,32 +93,3 @@ Transforms synthetic CSV records into provenance-aware relationship graphs, with
 <p align="center">
   <img src="https://raw.githubusercontent.com/adithya6845/adithya6845/output/github-snake-dark.svg" alt="Animated snake traversing Adithya Kumar's GitHub contribution grid" width="100%" />
 </p>
-
-## Repository maintenance
-
-This repository powers the `adithya6845` GitHub profile. It contains the profile README, locally hosted artwork, two Python standard-library SVG generators, and GitHub Actions workflows that refresh contribution visuals.
-
-### Structure
-
-```text
-.
-├── README.md
-├── assets/                    # profile artwork and SVG generators
-├── profile-3d-contrib/        # generated contribution-calendar SVGs
-└── .github/workflows/         # contribution-asset workflows
-```
-
-### Setup and maintenance
-
-No package installation is required. The generators use only Python 3's standard library:
-
-```bash
-git clone https://github.com/adithya6845/adithya6845.git
-cd adithya6845
-python3 assets/gen_hero_svg.py
-python3 assets/gen_hackathon_svg.py
-```
-
-The generators overwrite `assets/profile-hero.svg` and `assets/hackathon-achievements.svg`. GitHub Actions refresh the 3D contribution calendar on `main` and publish contribution animations to the `output` branch on schedule or manual dispatch.
-
-This is a profile presentation and asset-generation repository, not a standalone web, API, mobile, or machine-learning application. The featured projects above are external repositories and are not implemented here.
