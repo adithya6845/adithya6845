@@ -20,8 +20,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/profile-mascot-optimized.png" alt="Original illustrated blue-violet robot developer working at a laptop" width="47%" />
-      <img src="assets/hooded-coder-loop.gif" alt="Looping hooded coder illustration with a gentle breathing-zoom animation" width="47%" />
+      <img src="assets/profile-mascot-optimized.png" alt="Original illustrated blue-violet robot developer working at a laptop" width="300" />
     </td>
   </tr>
 </table>
@@ -47,6 +46,10 @@
 
 > [!CAUTION]
 > Congratulations, you found me. Explore the projects and contribution animations below; some hosted stats can refresh with a delay.
+
+<p align="center">
+  <img src="assets/hooded-coder-loop.gif" alt="Looping hooded coder illustration with a gentle breathing-zoom animation" width="270" />
+</p>
 
 ## Featured projects
 
