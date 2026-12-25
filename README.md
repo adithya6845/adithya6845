@@ -2,6 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,45:1d4ed8,100:7c3aed&amp;height=220&amp;section=header&amp;text=ADITHYA%20KUMAR&amp;fontSize=48&amp;fontColor=f8fafc&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=WEB%20%7C%20ANDROID%20%7C%20APPLIED%20AI&amp;descAlignY=58&amp;descSize=16" alt="Adithya Kumar — Web, Android, Applied AI" width="100%" />
 </div>
 
+<p align="center">
+  <img src="assets/code-tags-loop.gif" alt="Three cyan code-tag icons animate as their slashes blink away and return" width="100%" />
+</p>
+
 <table>
   <tr>
     <td width="62%" valign="middle">
