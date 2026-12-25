@@ -19,40 +19,49 @@
 
 ## Tech Stack
 
-<p>
-  <strong>Core Stack</strong><br /><br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="40" height="40" alt="Kotlin" title="Kotlin" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="40" height="40" alt="Rust" title="Rust" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="40" height="40" alt="Android" title="Android" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jetpackcompose/jetpackcompose-original.svg" width="40" height="40" alt="Jetpack Compose" title="Jetpack Compose" />
-</p>
+<p align="center">Tools I use to build across applied AI, computer vision, full-stack web, and Android.</p>
 
-<p>
-  <strong>Applied AI &amp; Vision</strong><br /><br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;
-  <code>LLM INTEGRATIONS</code>&nbsp;&nbsp;<code>GRAPH ANALYTICS</code>
-</p>
-
-<p>
-  <strong>Product &amp; Developer Tooling</strong><br /><br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" height="40" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
-  <code>JETPACK COMPOSE</code>&nbsp;&nbsp;<code>AI AGENT TOOLING</code>
-</p>
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Languages</strong><br /><br />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />&nbsp;
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />&nbsp;
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=111111" alt="JavaScript" />&nbsp;
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin" />&nbsp;
+      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Web &amp; APIs</strong><br /><br />
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />&nbsp;
+      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />&nbsp;
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>AI &amp; Data</strong><br /><br />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />&nbsp;
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" /><br /><br />
+      <img src="https://img.shields.io/badge/LLM_Integrations-26334A?style=for-the-badge&amp;logo=openai&amp;logoColor=84D6E6" alt="LLM integrations" />&nbsp;
+      <img src="https://img.shields.io/badge/Graph_Analytics-26334A?style=for-the-badge&amp;logo=neo4j&amp;logoColor=84D6E6" alt="Graph analytics" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Mobile &amp; Tools</strong><br /><br />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=111111" alt="Android" />&nbsp;
+      <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose" /><br /><br />
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />&nbsp;
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /><br /><br />
+      <img src="https://img.shields.io/badge/AI_Agent_Tooling-26334A?style=for-the-badge&amp;logo=githubactions&amp;logoColor=84D6E6" alt="AI agent tooling" />
+    </td>
+  </tr>
+</table>
 ---
 
 ## Hackathon Wins
 
 <p align="center">
-  <img src="./assets/hackathon-achievements.svg" alt="Adithya Kumar's 2026 hackathon podium finishes and awards" width="100%" />
+  <img src="./assets/hackathon-wins.gif" alt="Animated overview of Adithya Kumar's hackathon wins and podium finishes" width="100%" />
 </p>
 
 ---
