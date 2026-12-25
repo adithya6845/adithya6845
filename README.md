@@ -34,6 +34,13 @@
   <img src="https://img.shields.io/github/followers/adithya6845?label=Followers&amp;style=for-the-badge&amp;logo=github&amp;color=181717" alt="GitHub followers" />
 </div>
 
+<p align="center">
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#technologies">Tech stack</a> ·
+  <a href="#github-stats">GitHub stats</a> ·
+  <a href="#contribution-animations">Contributions</a>
+</p>
+
 ## A quick note
 
 <img align="right" src="assets/hooded-coder-loop.gif" alt="Looping hooded coder illustration with a gentle breathing-zoom animation" width="210" />
@@ -161,4 +168,12 @@
 
 <div align="center">
   <sub>Thanks for visiting. Check each repository for its current scope, setup instructions, and project-specific details.</sub>
+</div>
+
+<p align="center">
+  <a href="#">Back to top ↑</a>
+</p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7c3aed,50:1d4ed8,100:111827&amp;height=90&amp;section=footer" alt="Blue and violet wave footer" width="100%" />
 </div>
