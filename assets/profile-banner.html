@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200, initial-scale=1">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 450px; overflow: hidden; background: #0b1120; }
+  body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Arial, sans-serif; color: #edf4ff; }
+  #banner {
+    position: relative; width: 1200px; height: 450px; overflow: hidden; border-radius: 18px;
+    background: radial-gradient(ellipse at 78% 8%, rgba(32,77,117,.27), transparent 42%), linear-gradient(120deg, #0a1020 0%, #0c1729 52%, #0a1222 100%);
+    border: 1px solid #2c3e5a; box-shadow: inset 0 0 0 1px rgba(115,211,233,.05);
+  }
+  #banner:before { content:""; position:absolute; inset:0; pointer-events:none; opacity:.22;
+    background-image: linear-gradient(rgba(137,177,214,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(137,177,214,.08) 1px, transparent 1px);
+    background-size: 32px 32px; mask-image: linear-gradient(90deg, transparent, #000 38%, #000 100%); }
+  .corner { position:absolute; width:18px; height:18px; border-color:#74d8e6; opacity:.82; z-index:4; }
+  .tl { left:16px; top:16px; border-left:2px solid; border-top:2px solid; }
+  .tr { right:16px; top:16px; border-right:2px solid; border-top:2px solid; }
+  .bl { left:16px; bottom:16px; border-left:2px solid; border-bottom:2px solid; }
+  .br { right:16px; bottom:16px; border-right:2px solid; border-bottom:2px solid; }
+  .layout { position:relative; z-index:1; display:grid; grid-template-columns: 38% 62%; height:100%; padding:18px; gap:0; }
+  .scene { position:relative; align-self:stretch; margin:0; overflow:hidden; border:1px solid rgba(112,151,190,.35); border-radius:11px 0 0 11px;
+    background: radial-gradient(ellipse at 50% 74%, rgba(15,57,76,.45), transparent 50%), #070b13; }
+  .scene:after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(180deg, rgba(9,17,31,.05), transparent 26%, transparent 74%, rgba(8,14,24,.62)); }
+  .scene-label { position:absolute; left:20px; top:17px; z-index:2; color:#83a2c3; font:11px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:2px; text-transform:uppercase; }
+  .scene-label b { color:#64d8e5; font-weight:700; }
+  .scene img { position:absolute; z-index:1; left:50%; top:50%; transform:translate(-50%,-47%); width:286px; height:318px; object-fit:contain; image-rendering:auto; filter:drop-shadow(0 0 18px rgba(34,211,238,.10)); }
+  .scene-bottom { position:absolute; z-index:3; left:20px; bottom:17px; color:#97abc3; font:11px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:1.6px; text-transform:uppercase; }
+  .scene-bottom span { color:#f3b56b; }
+  .panel { position:relative; padding:22px 34px 18px 38px; border:1px solid rgba(112,151,190,.35); border-left:0; border-radius:0 11px 11px 0; background:linear-gradient(110deg, rgba(12,21,37,.91), rgba(13,24,42,.88)); }
+  .eyebrow { display:flex; align-items:center; justify-content:space-between; color:#87a0bd; font:11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:2px; text-transform:uppercase; }
+  h1 { margin:17px 0 8px; color:#f0f5ff; font:800 53px/.89 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:5px; text-shadow:0 0 24px rgba(96,206,232,.11); }
+  .role { margin:13px 0 12px; color:#b7c9dc; font:600 14px/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:1.2px; }
+  .cursor { display:inline-block; margin-left:4px; color:#73e4ed; animation:blink 1s steps(1,end) infinite; }
+  @keyframes blink { 0%,49% {opacity:1} 50%,100% {opacity:0} }
+  .cred { display:flex; align-items:center; gap:13px; width:max-content; min-width:258px; padding:7px 13px; border:1px solid rgba(103,213,232,.53); border-radius:5px; background:rgba(44,110,132,.12); }
+  .cred-num { color:#77e1ef; font:800 25px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .cred-label { color:#e2efff; font:700 11px/1.25 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:1.1px; }
+  .cred-label small { color:#86a5c2; font:10px/1.25 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:1.8px; }
+  .stack-head { display:flex; align-items:center; gap:10px; margin:14px 0 8px; color:#8eabc8; font:11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:2px; text-transform:uppercase; }
+  .equalizer { display:flex; height:13px; align-items:center; gap:3px; }
+  .equalizer i { display:block; width:3px; height:5px; border-radius:2px; background:#65d9e8; animation:eq .65s ease-in-out infinite alternate; }
+  .equalizer i:nth-child(2) { animation-delay:.18s; }
+  .equalizer i:nth-child(3) { animation-delay:.34s; }
+  .equalizer i:nth-child(4) { animation-delay:.10s; }
+  @keyframes eq { to { height:13px; opacity:.48; } }
+  .chips { display:grid; grid-template-columns:repeat(4,1fr); gap:7px 8px; }
+  .chip { display:flex; align-items:center; justify-content:center; height:30px; border:1px solid #31435d; border-radius:4px; background:rgba(17,29,48,.84); color:#a9bdd3; font:700 10px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing:1.1px;
+    animation: chip-glow 8s linear infinite; animation-delay:calc(var(--i) * 1s); }
+  @keyframes chip-glow {
+    0%,9% { border-color:#66d9e8; color:#f5fdff; background:rgba(36,104,128,.34); box-shadow:0 0 13px rgba(58,197,220,.28), inset 0 0 9px rgba(68,207,228,.10); }
+    10%,100% { border-color:#31435d; color:#a9bdd3; background:rgba(17,29,48,.84); box-shadow:none; }
+  }
+  .status { position:absolute; right:33px; top:21px; display:flex; gap:5px; }
+  .status i { width:5px; height:5px; border-radius:50%; background:#73e1eb; opacity:.8; }
+  .status i:nth-child(2) { background:#f5b565; }
+  .status i:nth-child(3) { background:#8293ff; }
+</style>
+</head>
+<body>
+  <main id="banner" role="img" aria-label="Adithya Kumar, applied AI and computer vision, 12 hackathon podium finishes, 2026">
+    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+    <div class="layout">
+      <section class="scene">
+        <div class="scene-label"><b>●</b> ADITHYA LAB / 2026</div>
+        <img src="./hooded-coder-loop.gif" alt="">
+        <div class="scene-bottom">SIGNAL <span>→</span> SYSTEM <span>→</span> SHIP</div>
+      </section>
+      <section class="panel">
+        <div class="eyebrow"><span>PROFILE / 01 &nbsp;·&nbsp; AI + SYSTEMS</span><span class="status"><i></i><i></i><i></i></span></div>
+        <h1>ADITHYA<br>KUMAR</h1>
+        <p class="role">APPLIED AI · COMPUTER VISION · PRODUCT ENGINEERING<span class="cursor">▌</span></p>
+        <div class="cred"><span class="cred-num">12</span><span class="cred-label">HACKATHON PODIUMS<br><small>2026 SEASON</small></span></div>
+        <div class="stack-head"><span>TECH STACK</span><span class="equalizer"><i></i><i></i><i></i><i></i></span></div>
+        <div class="chips">
+          <span class="chip" style="--i:0">PYTHON</span>
+          <span class="chip" style="--i:1">TYPESCRIPT</span>
+          <span class="chip" style="--i:2">KOTLIN</span>
+          <span class="chip" style="--i:3">RUST</span>
+          <span class="chip" style="--i:4">REACT</span>
+          <span class="chip" style="--i:5">FASTAPI</span>
+          <span class="chip" style="--i:6">OPENCV</span>
+          <span class="chip" style="--i:7">PYTORCH</span>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,59 +1,71 @@
+<div align="center">
+  <img src="./assets/profile-banner.gif" alt="Adithya Kumar — Applied AI, computer vision, 12 hackathon podiums" width="100%" />
+</div>
+
+<p align="center">
+  <a href="https://inkloom.art"><img src="https://img.shields.io/badge/Project-Inkloom-0C182E?style=for-the-badge&amp;logo=vercel&amp;logoColor=84D6E6&amp;labelColor=112642" alt="Live project: Inkloom" /></a>
+  <a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0C182E?style=for-the-badge&amp;logo=linkedin&amp;logoColor=84D6E6&amp;labelColor=112642" alt="LinkedIn" /></a>
+  <a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-0C182E?style=for-the-badge&amp;logo=gmail&amp;logoColor=84D6E6&amp;labelColor=112642" alt="Email" /></a>
+  <a href="https://github.com/adithya6845?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0C182E?style=for-the-badge&amp;logo=github&amp;logoColor=84D6E6&amp;labelColor=112642" alt="All repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=adithya6845&amp;style=for-the-badge&amp;color=3E7291&amp;labelColor=112642&amp;label=VIEWS" alt="Profile views" />
+</p>
+
+<p align="center">
+  <strong>B.E. CSE (AI/ML)</strong> undergrad at AMC Engineering College, Bengaluru · <strong>Engineer Intern</strong> at Vayu Aarambh Innovations<br />
+  Turning prototypes into deployable products across <strong>AI &amp; Vision</strong>, <strong>Android</strong>, <strong>Agent Tooling</strong> and <strong>Creative Systems</strong>.
+</p>
+
+---
+
+## Tech Stack
+
+<p>
+  <strong>Core Stack</strong><br /><br />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="40" height="40" alt="Kotlin" title="Kotlin" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="40" height="40" alt="Rust" title="Rust" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="40" height="40" alt="FastAPI" title="FastAPI" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="40" height="40" alt="Android" title="Android" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jetpackcompose/jetpackcompose-original.svg" width="40" height="40" alt="Jetpack Compose" title="Jetpack Compose" />
+</p>
+
+<p>
+  <strong>Applied AI &amp; Vision</strong><br /><br />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV" title="OpenCV" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch" title="PyTorch" />&nbsp;&nbsp;
+  <code>LLM INTEGRATIONS</code>&nbsp;&nbsp;<code>GRAPH ANALYTICS</code>
+</p>
+
+<p>
+  <strong>Product &amp; Developer Tooling</strong><br /><br />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git" title="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" height="40" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
+  <code>JETPACK COMPOSE</code>&nbsp;&nbsp;<code>AI AGENT TOOLING</code>
+</p>
+
+---
+
+## Hackathon Wins
+
+<p align="center">
+  <img src="./assets/hackathon-achievements.svg" alt="Adithya Kumar's 2026 hackathon podium finishes and awards" width="100%" />
+</p>
+
+---
+
+## GitHub Overview
+
 <table>
   <tr>
-    <td width="30%" align="center" valign="middle">
-      <img src="./assets/hooded-coder-loop.gif" width="235" alt="Animated neon silhouette coding at a laptop">
-    </td>
-    <td width="70%" valign="middle">
-      <sub>PROFILE / 01 &nbsp;·&nbsp; APPLIED AI + SYSTEMS</sub>
-      <h1>ADITHYA KUMAR</h1>
-      <p><strong>APPLIED AI &nbsp;·&nbsp; COMPUTER VISION &nbsp;·&nbsp; PRODUCT ENGINEERING</strong></p>
-      <p><strong>12 HACKATHON PODIUM FINISHES</strong> &nbsp;·&nbsp; <sub>2026</sub></p>
-      <p><code>PYTHON</code> <code>TS / JS</code> <code>KOTLIN</code> <code>RUST</code><br><code>REACT</code> <code>FASTAPI</code> <code>OPENCV</code> <code>PYTORCH</code></p>
-      <p><img src="./assets/code-tags-loop.gif" width="260" alt="Looping code-tag animation"></p>
-    </td>
+    <td width="50%"><img src="https://github-readme-stats.vercel.app/api?username=adithya6845&amp;show_icons=true&amp;hide_border=true&amp;title_color=84D6E6&amp;icon_color=84D6E6&amp;text_color=CBD5E1&amp;bg_color=0C182E" alt="GitHub statistics for adithya6845" width="100%" /></td>
+    <td width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithya6845&amp;layout=compact&amp;hide_border=true&amp;title_color=84D6E6&amp;text_color=CBD5E1&amp;bg_color=0C182E" alt="Top languages for adithya6845" width="100%" /></td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://inkloom.art"><img src="https://img.shields.io/badge/INKLOOM-LIVE-101722?style=for-the-badge&amp;labelColor=101722&amp;logo=vercel&amp;logoColor=62E6D0" alt="Inkloom live site"></a>
-  &nbsp;<a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-101722?style=for-the-badge&amp;labelColor=101722&amp;logo=linkedin&amp;logoColor=62E6D0" alt="Connect on LinkedIn"></a>
-  &nbsp;<a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-101722?style=for-the-badge&amp;labelColor=101722&amp;logo=gmail&amp;logoColor=62E6D0" alt="Send email"></a>
-  &nbsp;<a href="https://github.com/adithya6845?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-101722?style=for-the-badge&amp;labelColor=101722&amp;logo=github&amp;logoColor=62E6D0" alt="Explore repositories"></a>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="GitHub contribution graph" width="100%" />
 </p>
-
-<p align="center"><strong>B.E. CSE (AI &amp; ML)</strong> at AMC Engineering College, Bengaluru (2024–2028) &nbsp;·&nbsp; Engineer Intern at Vayu Aarambh Innovations (2026).<br>I build practical tools across computer vision, creative AI, Android, and AI-agent workflows.</p>
-
----
-
-## Selected work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>01 / CREATIVE SYSTEMS</sub>
-      <h3><a href="https://github.com/adithya6845/inkloom">Inkloom ↗</a></h3>
-      <p>An AI-assisted identity workflow that turns a brand brief into visual constraints, typography, symbols, and composed logo lockups.</p>
-      <p><a href="https://inkloom.art">LIVE SITE ↗</a> &nbsp;·&nbsp; <a href="https://github.com/adithya6845/inkloom">SOURCE ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <sub>02 / AGENT INFRASTRUCTURE</sub>
-      <h3><a href="https://github.com/adithya6845/nasiko">Nasiko ↗</a></h3>
-      <p>A Rust developer control plane for discovering AI agents, choosing models, and understanding usage and spend.</p>
-      <p><a href="https://github.com/adithya6845/nasiko">SOURCE ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub>03 / COMPUTER VISION</sub>
-      <h3><a href="https://github.com/adithya6845/smart_cctv_camera">Synthetic Sentinel ↗</a></h3>
-      <p>A monitoring prototype built around object detection, configurable zones, tracking, and searchable events.</p>
-      <p><a href="https://github.com/adithya6845/smart_cctv_camera">SOURCE ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <sub>04 / ANDROID · COMMUNITY</sub>
-      <h3><a href="https://github.com/adithya6845/campusconnect">Campus Connect ↗</a></h3>
-      <p>An Android prototype for finding research and project collaborators, with a local “What If” simulator.</p>
-      <p><a href="https://github.com/adithya6845/campusconnect">SOURCE ↗</a></p>
-    </td>
-  </tr>
-</table>
