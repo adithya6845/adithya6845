@@ -1,95 +1,62 @@
-<div align="center">
-  <img src="./assets/profile-banner.gif" alt="Animated retro pixel-art banner featuring Adithya Kumar at a computer" width="100%" />
-</div>
+# Adithya Kumar · GitHub Profile
 
-<p align="center">
-  <a href="https://inkloom.art"><img src="https://img.shields.io/badge/Project-Inkloom-0C182E?style=for-the-badge&amp;logo=vercel&amp;logoColor=84D6E6&amp;labelColor=112642" alt="Live project: Inkloom" /></a>
-  <a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0C182E?style=for-the-badge&amp;logo=linkedin&amp;logoColor=84D6E6&amp;labelColor=112642" alt="LinkedIn" /></a>
-  <a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-0C182E?style=for-the-badge&amp;logo=gmail&amp;logoColor=84D6E6&amp;labelColor=112642" alt="Email" /></a>
-  <a href="https://adithya-portfolio-sage.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0C182E?style=for-the-badge&amp;logo=vercel&amp;logoColor=84D6E6&amp;labelColor=112642" alt="Portfolio website" /></a>
-  <img src="https://komarev.com/ghpvc/?username=adithya6845&amp;style=for-the-badge&amp;color=3E7291&amp;labelColor=112642&amp;label=VIEWS" alt="Profile views" />
-</p>
+This repository powers the `adithya6845` GitHub profile page. It contains the profile README, locally hosted visual assets, two small Python generators for SVG artwork, and GitHub Actions workflows that refresh contribution-calendar and contribution-animation assets. It is a presentation and automation repository, not a standalone application.
 
-<p align="center">
-  <strong>B.E. CSE (AI/ML)</strong> undergrad at AMC Engineering College, Bengaluru · <strong>Engineer Intern</strong> at Vayu Aarambh Innovations<br />
-  Turning prototypes into deployable products across <strong>AI &amp; Vision</strong>, <strong>Android</strong>, <strong>Agent Tooling</strong> and <strong>Creative Systems</strong>.
-</p>
+## Profile
 
----
+- B.E. CSE (AI/ML) undergraduate at AMC Engineering College, Bengaluru
+- Engineer Intern at Vayu Aarambh Innovations
+- Focus areas listed in the profile: AI and computer vision, Android, agent tooling, and creative systems
+- [LinkedIn](https://www.linkedin.com/in/adithya-kumar-616273346/) · [Portfolio](https://adithya-portfolio-sage.vercel.app/) · [Email](mailto:adithya6845@gmail.com)
 
-## Tech Stack
+## What is included
 
-<p align="left">
-  <strong>LANGUAGES</strong><br />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />&nbsp;
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />&nbsp;
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=111111" alt="JavaScript" />&nbsp;
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin" />&nbsp;
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust" />
-</p>
-<p align="left">
-  <strong>WEB &amp; BACKEND</strong><br />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />&nbsp;
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />&nbsp;
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
-</p>
-<p align="left">
-  <strong>AI &amp; DATA</strong><br />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV" />&nbsp;
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />&nbsp;
-  <img src="https://img.shields.io/badge/LLM_Integrations-26334A?style=for-the-badge&amp;logo=openai&amp;logoColor=84D6E6" alt="LLM integrations" />&nbsp;
-  <img src="https://img.shields.io/badge/Graph_Analytics-26334A?style=for-the-badge&amp;logo=neo4j&amp;logoColor=84D6E6" alt="Graph analytics" />
-</p>
-<p align="left">
-  <strong>MOBILE &amp; DEVELOPER TOOLS</strong><br />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=111111" alt="Android" />&nbsp;
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose" />&nbsp;
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />&nbsp;
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />&nbsp;
-  <img src="https://img.shields.io/badge/AI_Agent_Tooling-26334A?style=for-the-badge&amp;logo=githubactions&amp;logoColor=84D6E6" alt="AI agent tooling" />
-</p>
+- A profile landing page with local banner, hackathon, mascot, and field-notes artwork.
+- Verified technology badges and links to selected external projects.
+- Python scripts that generate `assets/profile-hero.svg` and `assets/hackathon-achievements.svg`.
+- Scheduled GitHub Actions workflows for 3D contribution-calendar SVGs and contribution animations published to the `output` branch.
 
-<hr />
+## Tech stack
 
-## Featured Projects
+- Markdown and HTML/CSS for the profile presentation
+- Python 3 standard library for SVG generation
+- SVG, GIF, JPEG, and PNG static assets
+- GitHub Actions, `github-profile-3d-contrib`, `snk`, and `pacman-contribution-graph` for generated contribution visuals
 
-### [Savadhan — Industrial Safety Training](https://github.com/adithya6845/Savadhan--SIH26041) · `LIVE DEMO`
+## Repository structure
 
-A mobile-first safety-training experience with interactive 3D hazard scenarios, guided assessments, and device-dependent AR practice. Training scenarios are simulations; they do not detect real hazards.
+```text
+.
+├── README.md
+├── assets/
+│   ├── gen_hero_svg.py
+│   ├── gen_hackathon_svg.py
+│   ├── profile-banner.html
+│   └── generated and supporting artwork
+├── profile-3d-contrib/
+│   └── generated contribution-calendar SVGs
+└── .github/workflows/
+    ├── profile-3d-contrib.yml
+    └── profile-animations.yml
+```
 
-**Stack:** `React` · `Three.js` · `WebXR` · `Capacitor` · `Supabase` · [Open live demo](https://savdhaan-gca5m6wv.manus.space/?app=1)
+## Setup and maintenance
 
-### [PotholePulse — AI Road-Damage Reporting](https://github.com/adithya6845/Potholes-AI) · `PROTOTYPE`
+No package installation is required. There is no `package.json`, Python dependency file, or application server in this repository.
 
-Assesses road-damage photos or drive captures with configurable vision models, keeps reviewable reports locally, and prepares complaint drafts for people to verify and submit themselves.
+```bash
+git clone https://github.com/adithya6845/adithya6845.git
+cd adithya6845
+python3 assets/gen_hero_svg.py
+python3 assets/gen_hackathon_svg.py
+```
 
-**Stack:** `JavaScript` · `Python` · `Capacitor / Android` · `OpenAI API` · `NVIDIA NIM`
+The generators overwrite their corresponding SVG files in `assets/`. The workflows run on schedule or by manual dispatch from the **Actions** tab. The animation workflow also runs when the profile README or that workflow changes; it publishes generated files to the `output` branch. The 3D contribution workflow commits refreshed files to `main` when its scheduled or manually triggered run produces changes.
 
-### [CrimeGraph-AI — Relationship Analytics](https://github.com/adithya6845/CrimeGraph-AI) · `SYNTHETIC-DATA DEMO`
+## Local visuals
 
-Transforms synthetic CSV records into provenance-aware relationship graphs, with network analytics and case workflows in a React dashboard.
+The profile embeds artwork already tracked in this repository, including `assets/profile-banner.gif`, `assets/hackathon-wins.gif`, `assets/profile-hero.svg`, `assets/hackathon-achievements.svg`, and `assets/profile-mascot-optimized.png`.
 
-**Stack:** `Python` · `FastAPI` · `NetworkX` · `React` · `TypeScript` · `Cytoscape.js`
+## Status and limitations
 
----
-
-## Hackathon Wins
-
-<p align="center">
-  <img src="./assets/hackathon-wins.gif" alt="Animated overview of Adithya Kumar's hackathon wins and podium finishes" width="100%" />
-</p>
-
----
-
-## GitHub Overview
-
-<table>
-  <tr>
-    <td width="50%"><img src="https://github-readme-stats.vercel.app/api?username=adithya6845&amp;show_icons=true&amp;hide_border=true&amp;title_color=84D6E6&amp;icon_color=84D6E6&amp;text_color=CBD5E1&amp;bg_color=0C182E" alt="GitHub statistics for adithya6845" width="100%" /></td>
-    <td width="50%"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithya6845&amp;layout=compact&amp;hide_border=true&amp;title_color=84D6E6&amp;text_color=CBD5E1&amp;bg_color=0C182E" alt="Top languages for adithya6845" width="100%" /></td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/adithya6845/adithya6845/output/github-snake-dark.svg" alt="Animated snake traversing Adithya Kumar's GitHub contribution grid" width="100%" />
-</p>
+This repository is complete as a GitHub profile presentation and asset-generation project. It does not provide a runnable web application, API, mobile application, test suite, or package lockfile. External project links in the profile point to separate repositories and are not implemented or validated here.
