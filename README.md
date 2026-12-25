@@ -164,6 +164,17 @@
   </p>
 </details>
 
+<details>
+  <summary>How this profile is maintained</summary>
+  <br />
+  This repository contains the profile README, its local artwork, generated 3D contribution SVGs, and the workflows that refresh the contribution visuals. There is no application package or local test suite to install or run; edit `README.md` or the files in `assets/` directly.
+  <ul>
+    <li><code>.github/workflows/profile-3d-contrib.yml</code> generates the 3D calendar daily (04:23 UTC) and on manual dispatch, then commits changed SVGs to <code>main</code>.</li>
+    <li><code>.github/workflows/profile-animations.yml</code> generates the snake and arcade graphs daily (03:17 UTC), on relevant pushes to <code>main</code>, and on manual dispatch; it publishes the generated SVGs to the <code>output</code> branch.</li>
+  </ul>
+  To refresh either set manually, open the corresponding workflow under the repository's **Actions** tab and choose **Run workflow**.
+</details>
+
 ---
 
 <div align="center">
