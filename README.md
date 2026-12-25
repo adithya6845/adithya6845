@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner.gif" alt="Adithya Kumar — Applied AI, computer vision, 12 hackathon podiums" width="100%" />
+  <img src="./assets/profile-banner.gif" alt="Animated retro pixel-art banner featuring Adithya Kumar at a computer" width="100%" />
 </div>
 
 <p align="center">
