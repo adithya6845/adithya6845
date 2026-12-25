@@ -6,7 +6,7 @@
   <a href="https://inkloom.art"><img src="https://img.shields.io/badge/Project-Inkloom-0C182E?style=for-the-badge&amp;logo=vercel&amp;logoColor=84D6E6&amp;labelColor=112642" alt="Live project: Inkloom" /></a>
   <a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0C182E?style=for-the-badge&amp;logo=linkedin&amp;logoColor=84D6E6&amp;labelColor=112642" alt="LinkedIn" /></a>
   <a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-0C182E?style=for-the-badge&amp;logo=gmail&amp;logoColor=84D6E6&amp;labelColor=112642" alt="Email" /></a>
-  <a href="https://github.com/adithya6845?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-0C182E?style=for-the-badge&amp;logo=github&amp;logoColor=84D6E6&amp;labelColor=112642" alt="All repositories" /></a>
+  <a href="https://adithya-portfolio-sage.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0C182E?style=for-the-badge&amp;logo=vercel&amp;logoColor=84D6E6&amp;labelColor=112642" alt="Portfolio website" /></a>
   <img src="https://komarev.com/ghpvc/?username=adithya6845&amp;style=for-the-badge&amp;color=3E7291&amp;labelColor=112642&amp;label=VIEWS" alt="Profile views" />
 </p>
 
