@@ -102,6 +102,10 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adithya6845&amp;theme=algolia" alt="GitHub contribution summary" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=adithya6845&amp;theme=algolia&amp;hide_border=true" alt="GitHub contribution streak statistics" width="495" />
+</p>
+
 ## 3D contribution view
 
 <p align="center">
