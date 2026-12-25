@@ -51,6 +51,28 @@
 
 <hr />
 
+## Featured Projects
+
+### [Savadhan — Industrial Safety Training](https://github.com/adithya6845/Savadhan--SIH26041) · `LIVE DEMO`
+
+A mobile-first safety-training experience with interactive 3D hazard scenarios, guided assessments, and device-dependent AR practice. Training scenarios are simulations; they do not detect real hazards.
+
+**Stack:** `React` · `Three.js` · `WebXR` · `Capacitor` · `Supabase` · [Open live demo](https://savdhaan-gca5m6wv.manus.space/?app=1)
+
+### [PotholePulse — AI Road-Damage Reporting](https://github.com/adithya6845/Potholes-AI) · `PROTOTYPE`
+
+Assesses road-damage photos or drive captures with configurable vision models, keeps reviewable reports locally, and prepares complaint drafts for people to verify and submit themselves.
+
+**Stack:** `JavaScript` · `Python` · `Capacitor / Android` · `OpenAI API` · `NVIDIA NIM`
+
+### [CrimeGraph-AI — Relationship Analytics](https://github.com/adithya6845/CrimeGraph-AI) · `SYNTHETIC-DATA DEMO`
+
+Transforms synthetic CSV records into provenance-aware relationship graphs, with network analytics and case workflows in a React dashboard.
+
+**Stack:** `Python` · `FastAPI` · `NetworkX` · `React` · `TypeScript` · `Cytoscape.js`
+
+---
+
 ## Hackathon Wins
 
 <p align="center">
