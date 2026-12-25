@@ -32,6 +32,8 @@
 
 ## A quick note
 
+<img align="right" src="assets/hooded-coder-loop.gif" alt="Looping hooded coder illustration with a gentle breathing-zoom animation" width="210" />
+
 > [!NOTE]
 > I build practical web and Android prototypes with React, Kotlin, Python, and FastAPI.
 
@@ -47,9 +49,7 @@
 > [!CAUTION]
 > Congratulations, you found me. Explore the projects and contribution animations below; some hosted stats can refresh with a delay.
 
-<p align="center">
-  <img src="assets/hooded-coder-loop.gif" alt="Looping hooded coder illustration with a gentle breathing-zoom animation" width="270" />
-</p>
+<br clear="right" />
 
 ## Featured projects
 
