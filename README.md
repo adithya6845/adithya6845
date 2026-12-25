@@ -1,24 +1,29 @@
-![Original signal-flow artwork: distinct paths converge into a layered system.](./assets/profile-field-notes.jpg)
-
-# Adithya Kumar
-
-**Applied AI · Computer vision · Product engineering**
-
-I build practical software from real-world signals—camera footage, creative briefs, research data, and AI-agent workflows—and shape it into something people can use.
-
-[LinkedIn ↗](https://www.linkedin.com/in/adithya-kumar-616273346/) · [Email ↗](mailto:adithya6845@gmail.com) · [All repositories ↗](https://github.com/adithya6845?tab=repositories)
-
----
-
-## At a glance
-
 <table>
   <tr>
-    <td width="34%" valign="top"><sub>01 / STUDY</sub><br><strong>B.E. CSE · AI &amp; ML</strong><br>AMC Engineering College · Bengaluru<br>2024–2028</td>
-    <td width="33%" valign="top"><sub>02 / INDUSTRY</sub><br><strong>Engineer Intern</strong><br>Vayu Aarambh Innovations · 2026</td>
-    <td width="33%" valign="top"><sub>03 / RECOGNITION</sub><br><strong>12 hackathon podium finishes</strong><br>2026</td>
+    <td width="30%" align="center" valign="middle">
+      <img src="./assets/hooded-coder-loop.gif" width="235" alt="Animated neon silhouette coding at a laptop">
+    </td>
+    <td width="70%" valign="middle">
+      <sub>PROFILE / 01 &nbsp;·&nbsp; APPLIED AI + SYSTEMS</sub>
+      <h1>ADITHYA KUMAR</h1>
+      <p><strong>APPLIED AI &nbsp;·&nbsp; COMPUTER VISION &nbsp;·&nbsp; PRODUCT ENGINEERING</strong></p>
+      <p><strong>12 HACKATHON PODIUM FINISHES</strong> &nbsp;·&nbsp; <sub>2026</sub></p>
+      <p><code>PYTHON</code> <code>TS / JS</code> <code>KOTLIN</code> <code>RUST</code><br><code>REACT</code> <code>FASTAPI</code> <code>OPENCV</code> <code>PYTORCH</code></p>
+      <p><img src="./assets/code-tags-loop.gif" width="260" alt="Looping code-tag animation"></p>
+    </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://inkloom.art"><img src="https://img.shields.io/badge/INKLOOM-LIVE-101722?style=for-the-badge&amp;labelColor=101722&amp;logo=vercel&amp;logoColor=62E6D0" alt="Inkloom live site"></a>
+  &nbsp;<a href="https://www.linkedin.com/in/adithya-kumar-616273346/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-101722?style=for-the-badge&amp;labelColor=101722&amp;logo=linkedin&amp;logoColor=62E6D0" alt="Connect on LinkedIn"></a>
+  &nbsp;<a href="mailto:adithya6845@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-101722?style=for-the-badge&amp;labelColor=101722&amp;logo=gmail&amp;logoColor=62E6D0" alt="Send email"></a>
+  &nbsp;<a href="https://github.com/adithya6845?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-101722?style=for-the-badge&amp;labelColor=101722&amp;logo=github&amp;logoColor=62E6D0" alt="Explore repositories"></a>
+</p>
+
+<p align="center"><strong>B.E. CSE (AI &amp; ML)</strong> at AMC Engineering College, Bengaluru (2024–2028) &nbsp;·&nbsp; Engineer Intern at Vayu Aarambh Innovations (2026).<br>I build practical tools across computer vision, creative AI, Android, and AI-agent workflows.</p>
+
+---
 
 ## Selected work
 
@@ -33,7 +38,7 @@ I build practical software from real-world signals—camera footage, creative br
     <td width="50%" valign="top">
       <sub>02 / AGENT INFRASTRUCTURE</sub>
       <h3><a href="https://github.com/adithya6845/nasiko">Nasiko ↗</a></h3>
-      <p>A Rust developer control plane for discovering AI agents, choosing models, and making usage and spend easier to understand.</p>
+      <p>A Rust developer control plane for discovering AI agents, choosing models, and understanding usage and spend.</p>
       <p><a href="https://github.com/adithya6845/nasiko">SOURCE ↗</a></p>
     </td>
   </tr>
@@ -52,17 +57,3 @@ I build practical software from real-world signals—camera footage, creative br
     </td>
   </tr>
 </table>
-
-## The through-line
-
-**Observe → model → build → refine.** I’m especially interested in the step from a promising prototype to a dependable, understandable product.
-
-## Working tools
-
-**Languages:** Python · TypeScript / JavaScript · Kotlin · Rust<br>
-**Product engineering:** React · Node.js · FastAPI · Jetpack Compose<br>
-**AI &amp; data:** OpenCV · PyTorch · LLM integrations · graph analytics
-
----
-
-Open to internships and collaborations in applied AI, computer vision, agent tooling, and product engineering. [Say hello on LinkedIn ↗](https://www.linkedin.com/in/adithya-kumar-616273346/) or [send me an email ↗](mailto:adithya6845@gmail.com).
