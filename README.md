@@ -57,11 +57,38 @@ My projects range from campus discovery and civic reporting to graph analytics, 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adithya6845&amp;theme=algolia" alt="GitHub contribution summary" width="100%" />
 </p>
 
-## Contribution calendar
+## Contribution animations
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/22c55e/adithya6845" alt="GitHub contribution calendar" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adithya6845/adithya6845/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adithya6845/adithya6845/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/adithya6845/adithya6845/output/github-snake.svg" alt="Animated snake eating my GitHub contributions" width="100%" />
+  </picture>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adithya6845/adithya6845/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adithya6845/adithya6845/output/pacman-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/adithya6845/adithya6845/output/pacman-contribution-graph.svg" alt="Animated Pac-Man contribution graph" width="100%" />
+  </picture>
+</p>
+
+<details>
+  <summary>More arcade animations — Breakout and Galaga</summary>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adithya6845/adithya6845/output/breakout-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adithya6845/adithya6845/output/breakout-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/adithya6845/adithya6845/output/breakout-contribution-graph.svg" alt="Animated Breakout contribution graph" width="100%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adithya6845/adithya6845/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/adithya6845/adithya6845/output/galaga-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/adithya6845/adithya6845/output/galaga-contribution-graph.svg" alt="Animated Galaga contribution graph" width="100%" />
+  </picture>
+</details>
 
 <details>
   <summary>More projects</summary>
