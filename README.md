@@ -5,9 +5,9 @@
 <table>
   <tr>
     <td width="62%" valign="middle">
-      <h2>Hey, I'm Adithya Kumar</h2>
+      <h2>Hello there, fellow &lt;coder /&gt;!</h2>
       <p>
-        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=21&amp;duration=2800&amp;pause=900&amp;color=22D3EE&amp;center=false&amp;vCenter=true&amp;width=650&amp;lines=Building+web+and+Android+prototypes;Exploring+practical+AI+and+data;Turning+ideas+into+working+software" alt="Building web and Android prototypes, exploring practical AI and data, and turning ideas into working software" />
+        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=21&amp;duration=2800&amp;pause=900&amp;color=22D3EE&amp;center=false&amp;vCenter=true&amp;width=650&amp;lines=Hello+there,+fellow+%3Ccoder+%2F%3E%21;Building+web+and+Android+prototypes;Exploring+practical+AI+and+data;Turning+ideas+into+working+software" alt="Animated coder greeting, followed by web, Android, AI, and data project descriptions" />
       </p>
       <p>
         I build practical web and Android prototypes with React, Kotlin, Python, and FastAPI. My projects explore campus discovery, civic reporting, graph analytics, computer vision, and interactive experiences.
@@ -20,7 +20,8 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="assets/profile-mascot-optimized.png" alt="Original illustrated blue-violet robot developer working at a laptop" width="300" />
+      <img src="assets/profile-mascot-optimized.png" alt="Original illustrated blue-violet robot developer working at a laptop" width="47%" />
+      <img src="assets/hooded-coder-loop.gif" alt="Looping hooded coder illustration with a gentle breathing-zoom animation" width="47%" />
     </td>
   </tr>
 </table>
@@ -45,7 +46,7 @@
 > Project maturity and setup vary. Please check each repository's README for current scope and instructions.
 
 > [!CAUTION]
-> Stats and hosted visuals may update on a delay because GitHub and third-party services cache their data.
+> Congratulations, you found me. Explore the projects and contribution animations below; some hosted stats can refresh with a delay.
 
 ## Featured projects
 
